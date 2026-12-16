@@ -20,4 +20,5 @@ Articles on test automation and AI in QA on [LinkedIn](https://www.linkedin.com/
 
 ## Credentials
 
-ISTQB Advanced Level Test Manager · BSc in Information Security · [Credly badges](https://www.credly.com/users/stoyan-topchiyski)
+[ISTQB Advanced Level Test Manager](https://drive.google.com/file/d/16Gdc6HYttx0PTIJvat1tGWbHqDdp3I7K/view) · BSc in Information Security · [Credly badges](https://www.credly.com/users/stoyan-topchiyski)
+
