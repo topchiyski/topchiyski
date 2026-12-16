@@ -11,12 +11,15 @@ I build test automation that earns its keep: tests that fail when the code is wr
 ## Featured repositories
 
 - **[playwright-maistor](https://github.com/topchiyski/playwright-maistor):** a Playwright framework in TypeScript, checked by mutation testing.
-- **[java-httpclient](https://github.com/topchiyski/java-httpclient):** API tests with only the JDK's HttpClient and TestNG, companion code for my LinkedIn article.
-- **[istqb-hello-world](https://github.com/topchiyski/istqb-hello-world):** classic test design techniques applied to a Java "Hello, World!".
+- **[istqb-hello-world](https://github.com/topchiyski/istqb-hello-world):** ISTQB techniques on "Hello, World!". LinkedIn article: [ISTQB Is Dead Weight Until You Code It](https://www.linkedin.com/pulse/istqb-dead-weight-until-you-code-stoyan-topchiyski-irtpf/)
+- **[java-httpclient](https://github.com/topchiyski/java-httpclient):** API tests with only the JDK's HttpClient. LinkedIn article: [Zero-Dependency API Testing in Java](https://www.linkedin.com/pulse/15-second-wait-before-test-1-even-starts-stoyan-topchiyski-qa1pf/)
+- **[var-good-bad-ugly](https://github.com/topchiyski/var-good-bad-ugly):** Java `var` pitfalls and fixes. LinkedIn article: [Why Your Java var Code Fails Code Review](https://www.linkedin.com/pulse/why-your-java-var-code-fails-review-stoyan-topchiyski-xwome/)
 
-## Writing
+## More LinkedIn articles
 
-Articles on test automation and AI in QA on [LinkedIn](https://www.linkedin.com/in/stoyan-topchiyski/).
+- [How CLAUDE.md Really Works Under the Hood](https://www.linkedin.com/pulse/how-claudemd-really-works-under-hood-stoyan-topchiyski-4ss0c/)
+- [AI & Your Tech Career: Mastering Upheaval with Mental Models](https://www.linkedin.com/pulse/ai-your-tech-career-mastering-upheaval-mental-models-topchiyski-wn5lf/)
+- [The Reading Leverage](https://www.linkedin.com/pulse/reading-leverage-stoyan-topchiyski-4n8hf/)
 
 ## Credentials
 
