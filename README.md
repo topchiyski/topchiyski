@@ -22,3 +22,6 @@ Articles on test automation and AI in QA on [LinkedIn](https://www.linkedin.com/
 
 [ISTQB Advanced Level Test Manager](https://drive.google.com/file/d/16Gdc6HYttx0PTIJvat1tGWbHqDdp3I7K/view) · BSc in Information Security · [Credly badges](https://www.credly.com/users/stoyan-topchiyski)
 
+## Contact
+
+Write to me at [topchiyski.github.barrack710@simplelogin.com](mailto:topchiyski.github.barrack710@simplelogin.com) or on [LinkedIn](https://www.linkedin.com/in/stoyan-topchiyski/).
