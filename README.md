@@ -6,7 +6,7 @@ I build test automation that earns its keep: tests that fail when the code is wr
 
 - **Test automation frameworks:** Playwright with TypeScript, Java with REST Assured and the JDK's own HttpClient.
 - **Test quality:** mutation testing, so a green build means the tests can actually catch bugs.
-- **AI-assisted QA:** using AI coding assistants inside a disciplined workflow, with reviews and gates.
+- **AI-assisted Quality Assurance:** using AI coding assistants to write tests, then checking that those tests catch real bugs.
 
 ## Featured repositories
 
