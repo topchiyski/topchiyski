@@ -42,21 +42,40 @@ You don't have to take my word for it. Each article comes with a small repositor
 <table>
   <tr>
     <td width="33%" align="center">
-      <a href="https://github.com/topchiyski/istqb-hello-world"><img src="assets/istqb-hello-world-card.svg" width="100%" alt="istqb-hello-world: a lilac dumbbell in the shape of the letter H. Dead weight until you lift it."></a><br>
+      <a href="https://www.linkedin.com/pulse/istqb-dead-weight-until-you-code-stoyan-topchiyski-irtpf/"><img src="assets/istqb-hello-world-card.svg" width="100%" alt="Article: ISTQB Is Dead Weight Until You Code It, with a lilac dumbbell"></a><br>
       <a href="https://www.linkedin.com/pulse/istqb-dead-weight-until-you-code-stoyan-topchiyski-irtpf/"><b>Article</b></a> and <a href="https://github.com/topchiyski/istqb-hello-world"><b>code</b></a>
     </td>
     <td width="33%" align="center">
-      <a href="https://github.com/topchiyski/java-httpclient"><img src="assets/java-httpclient-card.svg" width="100%" alt="java-httpclient: a green plug whose cable forms the letter J. Already plugged in."></a><br>
+      <a href="https://www.linkedin.com/pulse/15-second-wait-before-test-1-even-starts-stoyan-topchiyski-qa1pf/"><img src="assets/java-httpclient-card.svg" width="100%" alt="Article: API Testing in Java Without an HTTP Library, with a green plug"></a><br>
       <a href="https://www.linkedin.com/pulse/15-second-wait-before-test-1-even-starts-stoyan-topchiyski-qa1pf/"><b>Article</b></a> and <a href="https://github.com/topchiyski/java-httpclient"><b>code</b></a>
     </td>
     <td width="33%" align="center">
-      <a href="https://github.com/topchiyski/var-good-bad-ugly"><img src="assets/var-good-bad-ugly-card.svg" width="100%" alt="var-good-bad-ugly: open scissors in the shape of the letter V. It cuts both ways."></a><br>
+      <a href="https://www.linkedin.com/pulse/why-your-java-var-code-fails-review-stoyan-topchiyski-xwome/"><img src="assets/var-good-bad-ugly-card.svg" width="100%" alt="Article: Why Your Java var Code Fails Code Review, with open scissors"></a><br>
       <a href="https://www.linkedin.com/pulse/why-your-java-var-code-fails-review-stoyan-topchiyski-xwome/"><b>Article</b></a> and <a href="https://github.com/topchiyski/var-good-bad-ugly"><b>code</b></a>
     </td>
   </tr>
 </table>
 
-More to read: [How CLAUDE.md Really Works Under the Hood](https://www.linkedin.com/pulse/how-claudemd-really-works-under-hood-stoyan-topchiyski-4ss0c/), [AI & Your Tech Career](https://www.linkedin.com/pulse/ai-your-tech-career-mastering-upheaval-mental-models-topchiyski-wn5lf/), [The Reading Leverage](https://www.linkedin.com/pulse/reading-leverage-stoyan-topchiyski-4n8hf/)
+### More to read
+
+These three come without a repository. Each one has something you can try today.
+
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <a href="https://www.linkedin.com/pulse/how-claudemd-really-works-under-hood-stoyan-topchiyski-4ss0c/"><img src="assets/claude-md-card.svg" width="100%" alt="Article: How CLAUDE.md Really Works Under the Hood, with a pink note"></a><br>
+      <a href="https://www.linkedin.com/pulse/how-claudemd-really-works-under-hood-stoyan-topchiyski-4ss0c/"><b>Article</b></a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://www.linkedin.com/pulse/ai-your-tech-career-mastering-upheaval-mental-models-topchiyski-wn5lf/"><img src="assets/tech-career-card.svg" width="100%" alt="Article: AI and Your Tech Career, with a person on a rope above a safety net"></a><br>
+      <a href="https://www.linkedin.com/pulse/ai-your-tech-career-mastering-upheaval-mental-models-topchiyski-wn5lf/"><b>Article</b></a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://www.linkedin.com/pulse/reading-leverage-stoyan-topchiyski-4n8hf/"><img src="assets/reading-leverage-card.svg" width="100%" alt="Article: The Reading Leverage, with books on a shelf"></a><br>
+      <a href="https://www.linkedin.com/pulse/reading-leverage-stoyan-topchiyski-4n8hf/"><b>Article</b></a>
+    </td>
+  </tr>
+</table>
 
 ## About me
 
@@ -64,61 +83,60 @@ I'm Stoyan, a test automation engineer in Sofia. In more than 15 years I have te
 
 I hold on to one idea: a test is only worth keeping if it fails when the code is wrong.
 
-<p align="center"><img src="assets/my-path.svg" width="100%" alt="My path in seven stops: Nemetschek, testing DocuWare, 2008 to 2015. Paysafe, testing Skrill Send Direct, 2016 to 2018. Isobar, testing for Adidas, 2018. Fourth, testing Adaco, 2018 to 2019. DataArt, internal projects, 2019 to 2020. Flutter, testing PokerStars, 2020 to 2026. Kalinka, my own project, since 2027."></p>
+<p><a href="https://github.com/topchiyski/kalinka"><img src="assets/path-kalinka.png" width="25%" align="top" alt="My path, newest first: Kalinka, my own project, since 2027"></a><picture><img src="assets/path-top.png" width="75%" align="top" alt="Flutter, testing PokerStars, 2020 to 2026. DataArt, internal projects, 2019 to 2020. Fourth, testing Adaco, 2018 to 2019."></picture><picture><img src="assets/path-bottom.png" width="100%" align="top" alt="Merkle, testing for Adidas, 2018. Paysafe, testing Skrill Send Direct, 2016 to 2018. Programista, testing SevOne, 2015. Nemetschek Bulgaria, testing DocuWare, 2008 to 2015."></picture></p>
 
-<p align="center">
-  <a href="https://drive.google.com/file/d/16Gdc6HYttx0PTIJvat1tGWbHqDdp3I7K/view"><img src="assets/istqb-advanced-test-manager.png" height="72" alt="ISTQB Certified Tester, Advanced Level, Test Manager, 2012"></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.credly.com/badges/f11ac403-d89c-4a81-b677-0f4f9b2211cd"><img src="https://images.credly.com/images/782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e/blob" height="72" alt="Google AI Professional Certificate, 2026"></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.credly.com/badges/cef1ba6a-f07c-4367-9a5c-403bb74903a9"><img src="https://images.credly.com/images/ddcc63a4-8ee9-42ef-8a68-cb7e39cfbfef/blob" height="72" alt="Google Cybersecurity Professional Certificate, 2026"></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.credly.com/badges/623744ad-e078-44fb-b866-80a2058e2ec0"><img src="https://images.credly.com/images/e41c77a7-4668-44e4-a196-008235304a3d/image.png" height="72" alt="IBM Generative AI for Software Developers Specialization, 2026"></a>
-</p>
+<p align="center"><a href="https://drive.google.com/file/d/16Gdc6HYttx0PTIJvat1tGWbHqDdp3I7K/view"><img src="assets/cert-istqb-advanced.png" width="33.33%" align="top" alt="ISTQB Certified Tester, Advanced Level, Test Manager, 2012"></a><a href="https://drive.google.com/file/d/1LklB84yr15DyPm_IazoAp6D6XCsinyke/view"><img src="assets/cert-istqb-foundation.png" width="33.33%" align="top" alt="ISTQB Certified Tester, Foundation Level, 2008"></a><a href="https://www.credly.com/badges/cef1ba6a-f07c-4367-9a5c-403bb74903a9"><img src="assets/cert-google-cybersecurity.png" width="33.33%" align="top" alt="Google Cybersecurity Professional Certificate, 2026"></a><a href="https://coursera.org/verify/specialization/K7H5MOROA9LI"><img src="assets/cert-claude-code.png" width="33.33%" align="top" alt="The Complete Claude Code and Claude Cowork Masterclass, 2026"></a><a href="https://www.credly.com/badges/f11ac403-d89c-4a81-b677-0f4f9b2211cd"><img src="assets/cert-google-ai.png" width="33.33%" align="top" alt="Google AI Professional Certificate, 2026"></a><a href="https://www.credly.com/badges/623744ad-e078-44fb-b866-80a2058e2ec0"><img src="assets/cert-ibm-software-developers.png" width="33.33%" align="top" alt="IBM Generative AI for Software Developers Specialization, 2026"></a><a href="https://www.credly.com/badges/8cbdef14-8969-432e-a652-9e8f2e11acde"><img src="assets/cert-ibm-education.png" width="33.33%" align="top" alt="IBM Generative AI for Education Professionals Specialization, 2026"></a><a href="https://drive.google.com/file/d/1mIdJnKZU20bZ-e4_o-wVPLGdQ96Xg3d1/view"><img src="assets/cert-pragmatic-web-services.png" width="33.33%" align="top" alt="Web Services Testing, course at Pragmatic, 2017"></a><a href="https://drive.google.com/file/d/1gh_xRMCsKdWVL-jlJz1XOUd8dklGrGzb/view"><img src="assets/cert-pragmatic-automation.png" width="33.33%" align="top" alt="Automated Testing, course at Pragmatic, 2015"></a></p>
 
 <details>
-<summary><b>Open every stop: what I did there, and the certificates from those years</b></summary>
+<summary><b>Open the story of each stop: what I tested there, and with which tools</b></summary>
 
 <br>
 
 <table>
   <tr>
-    <td width="76"><img src="assets/stop-nemetschek.svg" width="52" alt=""></td>
-    <td><b>Nemetschek Bulgaria</b>, January 2008 to September 2015<br>DocuWare, document management software: from junior to senior tester, on the web client and the workflow engine. Where I started.<br>Certificates: <a href="https://drive.google.com/file/d/16Gdc6HYttx0PTIJvat1tGWbHqDdp3I7K/view">ISTQB Advanced Level Test Manager</a> (2012), <a href="https://drive.google.com/file/d/1LklB84yr15DyPm_IazoAp6D6XCsinyke/view">ISTQB Foundation Level</a> (2008)<br>Also: BSc in Information Security (2015), <a href="https://drive.google.com/file/d/1gh_xRMCsKdWVL-jlJz1XOUd8dklGrGzb/view">Automated Testing</a> at Pragmatic (2015)</td>
+    <td width="150" align="center"><picture><img src="assets/logo-kalinka.png" width="124" alt=""></picture></td>
+    <td><a href="https://github.com/topchiyski/kalinka"><b>Kalinka</b></a>, since January 2027<br>A free, open source place to learn testing.</td>
   </tr>
   <tr>
-    <td width="76"><img src="assets/stop-paysafe.svg" width="52" alt=""></td>
-    <td><b>Paysafe</b>, October 2016 to April 2018<br>The launch of Skrill Send Direct (today Skrill Money Transfer), a money transfer service for more than 3 million Skrill customers: its first browser test suite, and checks of fees, settlement and currencies.<br>Courses at Pragmatic: <a href="https://drive.google.com/file/d/1mIdJnKZU20bZ-e4_o-wVPLGdQ96Xg3d1/view">Web Services Testing</a> (2017), <a href="https://drive.google.com/file/d/1FOJoy4ALrTmkRvQoXU5K3pfkiow85xZU/view">Programming with Java</a> (2016)</td>
+    <td width="150" align="center"><picture><img src="assets/logo-flutter.png" width="124" alt=""></picture></td>
+    <td><b>Flutter</b>, November 2020 to December 2026<br>All of it on the PokerStars brand, with a few teams over the years: first Automated Validations, a service team for the others, then player engagement and rewards. Web and desktop tests with Selenium and Java, later Cypress and TypeScript.</td>
   </tr>
   <tr>
-    <td width="76"><img src="assets/stop-isobar.svg" width="52" alt=""></td>
-    <td><b>Isobar</b> (today Merkle), April to October 2018<br>The Adidas automation framework: browser tests for the web shops around the world, with Selenium, Java and Cucumber.</td>
-  </tr>
-  <tr>
-    <td width="76"><img src="assets/stop-fourth.svg" width="52" alt=""></td>
-    <td><b>Fourth</b>, November 2018 to May 2019<br>Adaco, which hotels and restaurants use for purchasing and inventory: test scenarios in plain language (BDD with SpecFlow) and testing of new features.</td>
-  </tr>
-  <tr>
-    <td width="76"><img src="assets/stop-dataart.svg" width="52" alt=""></td>
+    <td width="150" align="center"><picture><img src="assets/logo-dataart.png" width="124" alt=""></picture></td>
     <td><b>DataArt</b>, October 2019 to November 2020<br>Internal projects: a UI test framework with Selenium WebDriver and Java, and API test suites with REST Assured.</td>
   </tr>
   <tr>
-    <td width="76"><img src="assets/stop-pokerstars.svg" width="52" alt=""></td>
-    <td><b>Flutter</b>, November 2020 to December 2026<br>All of it on the PokerStars brand, with a few teams over the years: first Automated Validations, a service team for the others, then player engagement and rewards. Web and desktop tests with Selenium and Java, later Cypress and TypeScript.<br>Certificates: <a href="https://www.credly.com/badges/f11ac403-d89c-4a81-b677-0f4f9b2211cd">Google AI Professional</a>, <a href="https://www.credly.com/badges/cef1ba6a-f07c-4367-9a5c-403bb74903a9">Google Cybersecurity Professional</a>, <a href="https://www.credly.com/badges/623744ad-e078-44fb-b866-80a2058e2ec0">Generative AI for Software Developers</a> (all 2026)</td>
+    <td width="150" align="center"><picture><img src="assets/logo-fourth.png" width="124" alt=""></picture></td>
+    <td><b>Fourth</b>, November 2018 to May 2019<br>Adaco, which hotels and restaurants use for purchasing and inventory: test scenarios in plain language (BDD with SpecFlow) and testing of new features.</td>
   </tr>
   <tr>
-    <td width="76"><img src="assets/stop-kalinka.svg" width="52" alt=""></td>
-    <td><a href="https://github.com/topchiyski/kalinka"><b>Kalinka</b></a>, since January 2027<br>A free, open source place to learn testing.</td>
+    <td width="150" align="center"><picture><img src="assets/logo-merkle.png" width="124" alt=""></picture></td>
+    <td><b>Merkle</b> (named Isobar at the time), April to October 2018<br>The Adidas automation framework: browser tests for the web shops around the world, with Selenium, Java and Cucumber.</td>
+  </tr>
+  <tr>
+    <td width="150" align="center"><picture><img src="assets/logo-paysafe.png" width="124" alt=""></picture></td>
+    <td><b>Paysafe</b>, October 2016 to April 2018<br>The launch of Skrill Send Direct (today Skrill Money Transfer), a money transfer service for more than 3 million Skrill customers: its first browser test suite, and checks of fees, settlement and currencies.</td>
+  </tr>
+  <tr>
+    <td width="150" align="center"><picture><img src="assets/logo-programista.png" width="124" alt=""></picture></td>
+    <td><b>Programista</b>, October to December 2015<br>SevOne, a platform that monitors network performance: test cases from the product requirements, and exploratory and regression testing by hand.</td>
+  </tr>
+  <tr>
+    <td width="150" align="center"><picture><img src="assets/logo-nemetschek.png" width="124" alt=""></picture></td>
+    <td><b>Nemetschek Bulgaria</b>, January 2008 to September 2015<br>DocuWare, document management software: from junior to senior tester, on the web client and the workflow engine. Where I started.<br>Also: BSc in Information Security (2015)</td>
   </tr>
 </table>
-
-All 34 of my badges are on [Credly](https://www.credly.com/users/stoyan-topchiyski).
 
 </details>
 
 ## Find me
 
-The fastest way to reach me is [**LinkedIn**](https://www.linkedin.com/in/stoyan-topchiyski/) or [**email**](mailto:topchiyski.github.barrack710@simplelogin.com): `topchiyski.github.barrack710@simplelogin.com`
+The fastest way to reach me is LinkedIn.
 
-**Follow Kalinka and me:** [YouTube](https://www.youtube.com/@stoyan.topchiyski), [Facebook](https://www.facebook.com/stoyan.topchiyski), [Instagram](https://www.instagram.com/stoyan.topchiyski/), [TikTok](https://www.tiktok.com/@stoyan_topchiyski), [X](https://x.com/st_topchiyski), [Threads](https://www.threads.com/@stoyan.topchiyski), [Bluesky](https://bsky.app/profile/stoyan-topchiyski.bsky.social)
+<p><a href="https://www.linkedin.com/in/stoyan-topchiyski/"><img src="assets/find-linkedin.svg" width="8.33%" align="top" alt="LinkedIn" title="LinkedIn"></a><a href="https://www.credly.com/users/stoyan-topchiyski"><img src="assets/find-credly.svg" width="8.33%" align="top" alt="Credly" title="Credly"></a><a href="https://www.youtube.com/@stoyan.topchiyski"><img src="assets/find-youtube.svg" width="8.33%" align="top" alt="YouTube" title="YouTube"></a><a href="https://www.reddit.com/user/stoyan_topchiyski"><img src="assets/find-reddit.svg" width="8.33%" align="top" alt="Reddit" title="Reddit"></a><a href="https://x.com/st_topchiyski"><img src="assets/find-x.svg" width="8.33%" align="top" alt="X" title="X"></a><a href="https://bsky.app/profile/stoyan-topchiyski.bsky.social"><img src="assets/find-bluesky.svg" width="8.33%" align="top" alt="Bluesky" title="Bluesky"></a><a href="https://t.me/stoyan_topchiyski"><img src="assets/find-telegram.svg" width="8.33%" align="top" alt="Telegram" title="Telegram"></a><a href="https://www.threads.com/@stoyan.topchiyski"><img src="assets/find-threads.svg" width="8.33%" align="top" alt="Threads" title="Threads"></a><a href="https://www.goodreads.com/user/show/72395934-stoyan-topchiyski"><img src="assets/find-goodreads.svg" width="8.33%" align="top" alt="Goodreads" title="Goodreads"></a><a href="https://www.facebook.com/stoyan.topchiyski"><img src="assets/find-facebook.svg" width="8.33%" align="top" alt="Facebook" title="Facebook"></a><a href="https://www.instagram.com/stoyan.topchiyski/"><img src="assets/find-instagram.svg" width="8.33%" align="top" alt="Instagram" title="Instagram"></a><a href="https://www.tiktok.com/@stoyan_topchiyski"><img src="assets/find-tiktok.svg" width="8.33%" align="top" alt="TikTok" title="TikTok"></a></p>
 
-**Talk to me:** [Telegram](https://t.me/stoyan_topchiyski), [Reddit](https://www.reddit.com/user/stoyan_topchiyski)
+Prefer email? Copy the address:
 
-**More about me:** [Credly](https://www.credly.com/users/stoyan-topchiyski), [Product Hunt](https://www.producthunt.com/@stoyan_topchiyski), and the books I read on [Goodreads](https://www.goodreads.com/user/show/72395934-stoyan-topchiyski)
+```text
+topchiyski.github.barrack710@simplelogin.com
+```
